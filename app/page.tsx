@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Demo from "./demo";
 
 const liveMarkets = [
   {
@@ -260,6 +261,9 @@ function Nav() {
           </a>
           <a href="#how" className="transition hover:text-foreground">
             How it works
+          </a>
+          <a href="#demo" className="transition hover:text-foreground">
+            Demo
           </a>
           <a href="#trust" className="transition hover:text-foreground">
             Trust
@@ -887,6 +891,7 @@ export default function Home() {
         <Ticker />
         <Stats />
         <HowItWorks />
+        <Demo />
         <LiveMarkets />
         <Trust />
         <FAQ />

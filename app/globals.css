@@ -150,3 +150,40 @@ summary::-webkit-details-marker {
   background: rgba(79, 139, 255, 0.3);
   color: #fff;
 }
+
+.demo-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: linear-gradient(to right, var(--accent-blue), var(--accent-purple)) no-repeat;
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  outline: none;
+}
+
+.demo-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--accent-blue);
+  cursor: pointer;
+  box-shadow: 0 0 16px rgba(79, 139, 255, 0.6);
+  transition: transform 0.1s ease;
+}
+
+.demo-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+.demo-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--accent-blue);
+  cursor: pointer;
+  box-shadow: 0 0 16px rgba(79, 139, 255, 0.6);
+}
